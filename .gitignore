@@ -1,0 +1,12 @@
+node_modules/
+dist/
+samples-out/
+test-results/
+*.log
+
+# Local notes and third-party study material; not part of the product.
+.scratch/
+research/
+
+# Third-party code kept for local comparison only (AGPL or unlicensed).
+public/local/
