@@ -1,0 +1,140 @@
+/** Paper abstract: a novel framework, extensive experiments, state-of-the-art nothing. */
+
+import type { Grammar } from '../codec.ts';
+import { enWords } from '../words.ts';
+
+export const abstract: Grammar = {
+  lang: 'en',
+  block: 25,
+  titles: [
+    'Rethinking the {object}: A Multi-Scale Perspective',
+    'On the {object} as a Latent Variable',
+    'Towards a Unified Theory of the {object}',
+    'The {object} Is All You Need',
+    'Revisiting the {object}: Lessons From {#} Experiments',
+    'A Bayesian Account of the {object}',
+    'Learning to Ignore the {object}',
+    'Scaling Laws for the {object}',
+  ],
+  intro: 'Abstract.',
+  outros: ['Code and data will be made available upon acceptance.', 'Keywords: latent structure, future work, more data.', 'The authors declare no competing interests.'],
+  sentences: [
+    'We propose {method}, {a} {adj} framework for {n}.',
+    'Unlike prior work, {method} {vs} {n} without {n}.',
+    'Experiments on {dataset} show {pct} gains in {metric}.',
+    'To our knowledge, we are the first to {v} {adj} {n}.',
+    'We show that {n} is {adj} and {adj} under mild assumptions.',
+    'Key insight: {n} is just {n}.',
+    'Results suggest {n} drives {n}.',
+    'Ablating the {part} costs {pct} {metric}.',
+    'Building on {n}, we introduce {method}.',
+    'In particular, {method} achieves {pct} {metric} on {dataset}.',
+    'Remarkably, the {object} {vs} {n}.',
+    'Existing methods {v} {n}; ours {v} {n}.',
+    'We cast {n} as {a} {adj} {task}.',
+    'Empirically, {method} beats {baseline} by {pct}.',
+    'Moreover, {method} runs on {hardware}.',
+    'However, {n} remains unsolved for {adj} {n}.',
+    'We decompose the {object} into {n} and {n}.',
+    'Surprisingly, {n} emerges from {n}.',
+    'Our method reduces {n} by {pct}.',
+    'Limitations include {n}, {n} and {n}.',
+    'Recent advances in {n} revive {n}.',
+    'A study with {crowd} finds {pct} prefer {method}.',
+    'Compared to {baseline}, {method} {vs} {n}.',
+    'We hypothesize {n} causes {n}.',
+    'Notably, the {object} need not be {adj}.',
+    'This work bridges {n} and {n}.',
+    'Future work will explore {adj} {n}.',
+    'On {dataset}, {method} reaches {pct} {metric}.',
+    'Despite only {size} parameters, {method} {vs} {n}.',
+    'Training takes {time} on {hardware}.',
+    'We evaluate on {dataset}, {dataset} and {dataset}.',
+    'Human raters prefer {method} over {baseline} {pct} of the time.',
+    'We prove {a} {adj} bound on {n}.',
+    'Our analysis connects {n} to {n}.',
+    'We train {method} on {dataset} for {time}.',
+    'The resulting model is {adj}, {adj} and {adj}.',
+    'Interestingly, {n} tracks {n} (r = {corr}).',
+    'Applied to the {object}, {method} recovers {n}.',
+    'Strikingly, {pct} of {n} is explained by the {object}.',
+    'We introduce {dataset}, {a} {adj} benchmark for {n}.',
+    'Finally, we show {method} {vs} {n} at scale.',
+    'Our approach is {adj}, yet {adj}.',
+    'Specifically, our {part} {vs} {n}.',
+    'Concretely, we replace the {part} with {a} {adj} {part}.',
+    'Counterintuitively, {adj} {n} {vs} {n}.',
+    'Each {adj} {part} {vs} {n}.',
+    'Crucially, {method} needs no {n}.',
+    'Across {crowd}, {method} is rated more {adj} than {baseline}.',
+    'Further, {n} scales with {n}.',
+    'In contrast, {baseline} {vs} {n}.',
+    'Qualitatively, {method} produces {adj} {n}.',
+    'Lastly, we release {dataset} and {method}.',
+    'Theoretically, {n} is bounded by {n}.',
+    'This suggests that the {object} is {adj}.',
+    'Beyond {n}, {method} also {vs} {n}.',
+    'Prior work on {n} ignores {n}.',
+    'Ironically, {n} {vs} {n}.',
+    'Formally, we model {n} as {a} {adj} {task}.',
+    'Pretraining on {dataset} improves {metric} by {pct}.',
+    'Overall, {method} is state of the art on {dataset}.',
+    'We benchmark {method}, {method} and {method}.',
+    'Gains persist across {size} to {size} parameters.',
+    'Even {a} {adj} variant halves {n}.',
+    'Here, {n} plays the role of {n}.',
+  ],
+  words: {
+    v: enWords(
+      `improve|outperform|match|halve|double|ignore|predict|explain|capture|model|learn|encode|decode|compress|align|reduce|remove|mitigate|eliminate|amplify|recover|discover|exploit|leverage|regularize|stabilize|accelerate|unify|generalize|approximate|estimate|bound|quantify|characterize|disentangle|localize|detect|forecast|simulate|imitate|mimic|rediscover|reinvent|sidestep|bypass|tolerate|absorb|denoise|distill|prune|quantize|retrieve|rank|summarize|translate|caption|segment|cluster|classify|regress|interpolate|extrapolate|calibrate|certify|verify|audit|overfit|underfit|memorize|forget|hallucinate|flatter|tokenize|embed|visualize|invert|reverse|smooth|sharpen|whiten|normalize|rescale|reweight|resample|bootstrap|ensemble|marginalize|integrate|differentiate|optimize|minimize|maximize|penalize|reward|punish|imagine|dream about|worry about|attend to|attend away from|route around|reason about|plan around|negotiate with|apologize for|celebrate|mourn|romanticize|gamify|monetize|democratize|scale|shrink|stretch|freeze|thaw|warm up|cool down|replace|replicate|refute|confirm|question|revisit|rethink|reframe|reconcile|untangle`,
+    ),
+    vs: enWords(
+      `improves|outperforms|matches|halves|doubles|ignores|predicts|explains|captures|models|learns|encodes|decodes|compresses|aligns|reduces|removes|mitigates|eliminates|amplifies|recovers|discovers|exploits|leverages|regularizes|stabilizes|accelerates|unifies|generalizes|approximates|estimates|bounds|quantifies|characterizes|disentangles|localizes|detects|forecasts|simulates|imitates|mimics|rediscovers|reinvents|sidesteps|bypasses|tolerates|absorbs|denoises|distills|prunes|quantizes|retrieves|ranks|summarizes|translates|captions|segments|clusters|classifies|regresses|interpolates|extrapolates|calibrates|certifies|verifies|audits|overfits|underfits|memorizes|forgets|hallucinates|flatters|tokenizes|embeds|visualizes|inverts|reverses|smooths|sharpens|whitens|normalizes|rescales|reweights|resamples|bootstraps|ensembles|marginalizes|integrates|differentiates|optimizes|minimizes|maximizes|penalizes|rewards|punishes|imagines|dreams about|worries about|attends to|attends away from|routes around|reasons about|plans around|negotiates with|apologizes for|celebrates|mourns|romanticizes|gamifies|monetizes|democratizes|scales|shrinks|stretches|freezes|thaws|warms up|cools down|replaces|replicates|refutes|confirms|questions|revisits|rethinks|reframes|reconciles|untangles`,
+    ),
+    method: enWords(
+      `NapNet|NapFormer|NapGPT|NapLM|SnackNet|SnackFormer|SnackGPT|SnackLM|SockNet|SockFormer|SockGPT|SockLM|DeskNet|DeskFormer|DeskGPT|DeskLM|LunchNet|LunchFormer|LunchGPT|LunchLM|CoffeeNet|CoffeeFormer|CoffeeGPT|CoffeeLM|MoodNet|MoodFormer|MoodGPT|MoodLM|VibeNet|VibeFormer|VibeGPT|VibeLM|MemoNet|MemoFormer|MemoGPT|MemoLM|InboxNet|InboxFormer|InboxGPT|InboxLM|FridgeNet|FridgeFormer|FridgeGPT|FridgeLM|StaplerNet|StaplerFormer|StaplerGPT|StaplerLM|CouchNet|CouchFormer|CouchGPT|CouchLM|MondayNet|MondayFormer|MondayGPT|MondayLM|SofaNet|SofaFormer|SofaGPT|SofaLM|TeaNet|TeaFormer|TeaGPT|TeaLM|DonutNet|DonutFormer|DonutGPT|DonutLM|PigeonNet|PigeonFormer|PigeonGPT|PigeonLM|YawnNet|YawnFormer|YawnGPT|YawnLM|GossipNet|GossipFormer|GossipGPT|GossipLM|ToastNet|ToastFormer|ToastGPT|ToastLM|MuffinNet|MuffinFormer|MuffinGPT|MuffinLM|BagelNet|BagelFormer|BagelGPT|BagelLM|WaffleNet|WaffleFormer|WaffleGPT|WaffleLM|PickleNet|PickleFormer|PickleGPT|PickleLM|NoodleNet|NoodleFormer|NoodleGPT|NoodleLM|PretzelNet|PretzelFormer|PretzelGPT|PretzelLM|DoodleNet|DoodleFormer|DoodleGPT|DoodleLM|WiggleNet|WiggleFormer|WiggleGPT|WiggleLM|MumbleNet|MumbleFormer|MumbleGPT|MumbleLM|ShrugNet|ShrugFormer|ShrugGPT|ShrugLM|SighNet|SighFormer|SighGPT|SighLM`,
+    ),
+    dataset: enWords(
+      `Desk-1M|Desk-10K|Desk-QA|Desk-Bench|Desk-XL|Desk-Lite|Desk-v2|Desk-Hard|Inbox-1M|Inbox-10K|Inbox-QA|Inbox-Bench|Inbox-XL|Inbox-Lite|Inbox-v2|Inbox-Hard|Fridge-1M|Fridge-10K|Fridge-QA|Fridge-Bench|Fridge-XL|Fridge-Lite|Fridge-v2|Fridge-Hard|Sock-1M|Sock-10K|Sock-QA|Sock-Bench|Sock-XL|Sock-Lite|Sock-v2|Sock-Hard|Lunch-1M|Lunch-10K|Lunch-QA|Lunch-Bench|Lunch-XL|Lunch-Lite|Lunch-v2|Lunch-Hard|Memo-1M|Memo-10K|Memo-QA|Memo-Bench|Memo-XL|Memo-Lite|Memo-v2|Memo-Hard|Couch-1M|Couch-10K|Couch-QA|Couch-Bench|Couch-XL|Couch-Lite|Couch-v2|Couch-Hard|Printer-1M|Printer-10K|Printer-QA|Printer-Bench|Printer-XL|Printer-Lite|Printer-v2|Printer-Hard`,
+    ),
+    pct: enWords(
+      `0.1%|0.2%|0.3%|0.4%|0.5%|0.6%|0.7%|0.8%|0.9%|1.1%|1.2%|1.3%|1.4%|1.6%|1.7%|1.8%|1.9%|2.1%|2.3%|2.4%|2.6%|2.8%|3.1%|3.2%|3.5%|3.7%|3.9%|4.1%|4.4%|4.7%|5.2%|5.6%|5.9%|6.3%|6.8%|7.1%|7.6%|8.2%|8.9%|9.4%|9.9%|10.2%|11.7%|12.4%|13.9%|15.1%|17.3%|18.6%|21.4%|23.8%|27.5%|31.2%|36.6%|42.0%|48.3%|57.1%|64.9%|71.3%|88.8%|93.7%|99.1%|0.05%|0.01%|73.4%`,
+    ),
+    corr: enWords(
+      `0.12|0.17|0.21|0.24|0.28|0.31|0.33|0.37|0.39|0.42|0.44|0.48|0.51|0.53|0.57|0.59|0.61|0.64|0.66|0.69|0.71|0.73|0.76|0.78|0.81|0.83|0.86|0.88|0.91|0.93|0.95|0.97`,
+    ),
+    object: enWords(
+      `humble spreadsheet|office plant|group chat|coffee break|standup meeting|parking lot|sock drawer|sourdough starter|lunch queue|printer queue|weekly meeting|password reset|elevator pitch|unread inbox|commute|reply-all chain|office fridge|junk drawer|shared calendar|break room|team offsite|desk chair|vending machine|lost-and-found box|water cooler|fire drill|birthday card|potluck|out-of-office reply|Monday morning|Friday afternoon|stapler|whiteboard|sticky note|meeting invite|Slack thread|org chart|expense report|badge reader|hot desk|ceiling fan|houseplant|laundry pile|grocery list|bus stop|doorbell|kitchen sink|TV remote|spare key|umbrella stand|coat rack|recycling bin|thermostat|cat flap|rubber duck|paper clip|filing cabinet|coffee mug|lunchbox|alarm clock|shoelace|sofa cushion|garden hose|toaster`,
+    ),
+    adj: enWords(
+      `unified|hierarchical|self-supervised|scalable|interpretable|probabilistic|end-to-end|multi-scale|contrastive|lightweight|robust|token-level|differentiable|zero-shot|causal|modular|sparse|adaptive|nonparametric|geometric|variational|entropy-aware|label-free|data-efficient|human-aligned|recursive|structured|federated|neuro-symbolic|compositional|attention-free|Bayesian|convex|nonconvex|stochastic|deterministic|latent|implicit|explicit|generative|discriminative|autoregressive|diffusion-based|graph-based|kernel-based|transformer-based|convolutional|recurrent|residual|equivariant|invariant|multimodal|cross-modal|multilingual|multitask|few-shot|unsupervised|semi-supervised|weakly supervised|self-attentive|low-rank|high-dimensional|low-resource|energy-based|score-based|flow-based|physics-informed|uncertainty-aware|noise-robust|sample-efficient|compute-optimal|memory-efficient|parameter-efficient|training-free|gradient-free|model-agnostic|task-agnostic|domain-agnostic|architecture-agnostic|plug-and-play|lossless|lossy|quantized|distilled|pruned|frozen|pretrained|fine-tuned|instruction-tuned|retrieval-augmented|tool-augmented|agentic|emergent|scale-free|mean-field|linear|nonlinear|polynomial|logarithmic|exponential|spectral|topological|information-theoretic|game-theoretic|decision-theoretic|counterfactual|adversarial|certified|provable|verifiable|auditable|fair|private|differentially private|secure|decentralized|distributed|asynchronous|online|offline|continual|lifelong|curriculum-based|meta-learned|hypernetwork-based|mixture-of-experts|dense|shallow|deep|wide|narrow|tiny|massive|frugal|greedy|optimal|suboptimal|near-optimal|asymptotic|finite-sample|closed-form|iterative|amortized|hybrid|holistic|principled|heuristic|empirical|theoretical|minimal|maximal|elegant|simple|surprisingly simple|embarrassingly parallel|biologically plausible|cognitively inspired|brain-inspired|quantum|classical|symbolic|subsymbolic|discrete|continuous|smooth|Lipschitz|monotone|calibrated|temperature-scaled|normalized|whitened|centered|masked|bidirectional|unidirectional|cyclic|acyclic|stateful|stateless|streaming|real-time|interactive|embodied|grounded|situated|social|emotional|affective|polite|honest|harmless|helpful|sarcastic|whimsical|cozy|caffeinated|weekend-aware|Monday-robust|lunch-conditioned|vibe-aware|office-scale|desk-level|fridge-aware|sock-invariant|nap-efficient|post-hoc|ad hoc|a priori|data-driven|knowledge-guided|prompt-based|token-free|vision-language|speech-driven|text-only|pixel-level|object-centric|scene-level|event-driven|time-aware|calendar-aware|budget-aware|carbon-aware|energy-efficient|on-device|edge-friendly|cloud-native|open-weight|open-source|closed-source|black-box|white-box|gray-box|self-correcting|self-improving|self-aware|reflective|introspective|curious|anxious|optimistic|pessimistic|lukewarm|lazy-evaluated|overparameterized|underparameterized|well-posed|ill-posed|tractable|intractable|vaguely Bayesian|mostly harmless|label-efficient|hardware-aware|privacy-preserving|kernelized`,
+    ),
+    n: enWords(
+      `latent structure|entropy collapse|representation drift|commonsense|inductive bias|the generalization gap|long-range coherence|emergent alignment|sample efficiency|spectral bias|cross-attention|positional memory|catastrophic forgetting|distribution shift|implicit regularization|label noise|prior mismatch|signal sparsity|mode collapse|gradient starvation|calibration|semantic redundancy|negative transfer|reproducibility|evaluation leakage|overfitting|underfitting|memorization|grokking|double descent|scaling|hallucination|sycophancy|reward hacking|specification gaming|alignment|robustness|fairness|privacy|interpretability|explainability|uncertainty|variance|noise|sparsity|perplexity|attention|saliency|curvature|sharpness|flatness|plasticity|stability|convergence|divergence|oscillation|collapse|drift|shift|leakage|contamination|data quality|data scarcity|label scarcity|class imbalance|long-tail recall|few-shot transfer|in-context learning|tool use|planning|reasoning|abstraction|compositionality|systematicity|grounding|embodiment|world modeling|causal discovery|symbol grounding|credit assignment|exploration|exploitation|curiosity|intrinsic motivation|temporal abstraction|hierarchy|modularity|redundancy|compression|distillation|pruning|quantization|tokenization|segmentation|retrieval|ranking|recommendation|summarization|translation|captioning|dialogue|small talk|politeness|sarcasm detection|humor|irony|office politics|meeting fatigue|inbox entropy|desk clutter|snack allocation|coffee dependence|Monday sadness|lunch timing|nap scheduling|sock pairing|password fatigue|calendar Tetris|procrastination|small-batch training|weight decay|learning rate warmup|dropout|layer norm|batch norm|positional encoding|tokenizer drift|prompt sensitivity|instruction following|self-consistency|reward modeling|preference learning|RLHF|DPO|contrastive loss|cross-entropy|KL divergence|mutual information|free energy|the no-free-lunch theorem|the bitter lesson|the curse of dimensionality|the lottery ticket hypothesis|the manifold hypothesis|the bias-variance trade-off|bias|vagueness|ambiguity|polysemy|negation|counting|arithmetic|spelling|rhyme|meter|syntax|semantics|pragmatics|deixis|coreference|anaphora|common ground|theory of mind|social reasoning|moral reasoning|spatial reasoning|temporal reasoning|object permanence|occlusion|lighting|texture bias|shape bias|color constancy|motion blur|optical flow|depth estimation|pose estimation|keypoint detection|anomaly detection|change detection|outlier removal|denoising|super-resolution|inpainting|style transfer|domain adaptation|test-time training|active learning|online learning|federated averaging|gradient clipping|early stopping|checkpoint averaging|model merging|weight sharing|parameter tying|low-rank adaptation|prefix tuning|prompt tuning|beam search|nucleus sampling|temperature|repetition|verbosity|brevity|hedging|confidence|self-doubt|topic drift|persona drift|emotional contagion|groupthink|herd behavior|status signaling|small-world structure|criticality|chaos|entropy production|thermodynamic cost|energy use|carbon cost|latency|throughput|memory footprint|bandwidth|scope creep|feature creep|technical debt|bit rot|legacy code|code review|pair programming|rubber-duck debugging|reward sparsity|goal misgeneralization|shortcut learning|printer jamming|reply-all escalation|the residual stream|embedding geometry|soft prompting|power-law scaling|tail risk|metastability|loss spiking|cosine annealing|cache thrashing|minute-taking|status reporting|action-item drift|whiteboarding|the lunch break|the coffee break|the weekend|deadline pressure|vibe drift`,
+    ),
+    metric: enWords(
+      `accuracy|F1|BLEU|ROUGE|perplexity|recall|precision|AUC|mAP|top-1 accuracy|win rate|latency|throughput|energy use|vibes|politeness|coherence|helpfulness|harmlessness|honesty|calibration error|ECE|FID|CLIP score|human preference|Elo|exact match|pass@k|METEOR|CIDEr|SPICE|WER|CER|MOS|sock recall|nap quality|snack F1|lunch BLEU|meeting perplexity|inbox recall|desk entropy|coffee efficiency|reply latency|small-talk fluency|sarcasm F1|joke recall|patience|empathy|consistency|faithfulness|factuality|diversity|novelty|fluency|readability|toxicity|bias|robustness|sample efficiency|memory use|wall-clock time|carbon cost|reviewer happiness|BERTScore`,
+    ),
+    part: enWords(
+      `module|component|loss term|layer|stage|prior|head|branch|regularizer|block|encoder|decoder|objective|heuristic|constraint|hyperparameter|adapter|router|gate|memory|cache|tokenizer|embedding|attention head|residual path|warmup|scheduler|optimizer|sampler|critic|teacher|student`,
+    ),
+    task: enWords(
+      `bandit problem|game|graph|Markov chain|language|puzzle|auction|sorting problem|search problem|dialogue|negotiation|recipe|poem|dance|ritual|lottery|queue|tournament|maze|crossword|jigsaw|treasure hunt|card trick|chess endgame|sudoku|riddle|lullaby|haiku|sitcom|soap opera|committee vote|potluck`,
+    ),
+    baseline: enWords(
+      `common sense|random guessing|a human expert|prior work|the first draft|a linear probe|hand-crafted features|a lookup table|majority voting|the identity function|a coin flip|naive copying|GPT-2|BERT|a Magic 8-Ball|a well-tuned regex|an intern|a tired postdoc|the second author|a spreadsheet|logistic regression|k-means|a decision tree|a random forest|nearest neighbors|a bag of words|TF-IDF|a Markov chain|the mean|the median|the mode|a constant|silence|the abstract alone|the reviewers|a crowd of pigeons|a houseplant|the office cat|a fortune cookie|a horoscope|a dartboard|a pocket calculator|an abacus|a slide rule|a sundial|grep|sed|awk|Excel|a sticky note|last year's model|the previous version|our own earlier work|a strong baseline|a weak baseline|an oracle|chance|human performance|a sleepy human|a caffeinated human|a committee|vibes alone|a psychic|a weather vane`,
+    ),
+    crowd: enWords(
+      `12 participants|three graduate students|the authors' families|300 crowdworkers|our lab|a panel of librarians|five archivists|two cats|a focus group|domain experts|undergraduate volunteers|a skeptical reviewer|retired sysadmins|the night shift|anonymous strangers|a high school class|40 office workers|a book club|a choir|a bowling league|the IT desk|seven baristas|a chess club|a knitting circle|nine dentists|a jury|the reviewers|our neighbors|a marching band|a hockey team|four poets|a dozen accountants|a PTA|two interns|a pub quiz team|a church choir|the cleaning staff|a scout troop|a debate team|a yoga class|200 commuters|a film crew|a startup|a zoo|a soccer team|a garden club|a wedding party|the comment section|a group chat|a group of toddlers|a book fair|a farmers' market|a hospital ward|a call center|a law firm|a fire station|a bakery|a ferry crew|an orchestra|a theater troupe|a science fair|a cooking class|a bus depot|a reading group`,
+    ),
+    hardware: enWords(
+      `one GPU|a laptop|a toaster|a Raspberry Pi|eight A100s|a smart fridge|a phone|a calculator|a smartwatch|a microwave|two GPUs|a TPU pod|a gaming PC|a cluster|the cloud|a thin client|a fax machine|an abacus|a hearing aid|a car stereo|a pager|a router|a USB stick|a solar panel|a single CPU core|a server rack|a supercomputer|a tablet|an e-reader|a game console|a drone|a robot vacuum|a pocket calculator|a coffee machine|a thermostat|a doorbell camera|a printer|a scanner|a vending machine|a cash register|a parking meter|an elevator|a traffic light|a jukebox|a typewriter|a slide projector|a VCR|a Walkman|a Tamagotchi|a Game Boy|a flip phone|a mainframe|a workstation|a dusty desktop|a borrowed laptop|a university cluster|a gaming laptop|a home server|a NAS box|a smart speaker|a Kindle|a toy robot|a sewing machine|a modem`,
+    ),
+    time: enWords(
+      `three days|a weekend|two coffees|eleven minutes|a sabbatical|one epoch|a lunch break|six hours|a fortnight|a long weekend|two weeks|a month|a semester|a summer|a night|an afternoon|ninety seconds|four hours|a holiday|a rainy Sunday|a red-eye flight|a conference deadline|three sprints|one meeting|a nap|a commute|a podcast episode|a film|an opera|a season of TV|a lunar cycle|a fiscal quarter|a grant cycle|a PhD|a postdoc|a coffee|ten minutes|half a day|a full day|two nights|a business week|a bank holiday|an all-nighter|a power outage|a snow day|a reboot|an update|a reorg|a merger|a funding round|a budget cycle|a review cycle|one rebuttal|a camera-ready deadline|a long lunch|a short nap|a yoga class|a road trip|a train ride|a ferry crossing|a flight to Tokyo|a dentist appointment|a haircut|seven days`,
+    ),
+    size: enWords(
+      `7B|1.3M|12K|40K|70B|3B|125M|350M|1B|13B|65B|175B|540B|1T|8K|64K|300K|2M|5M|20M|60M|110M|200M|400M|800M|2B|6B|30B|100B|a dozen|a million|a billion|zero|imaginary|negative|a few hundred|a few thousand|half a billion|a quarter million|1.5B|2.7B|4B|9B|11B|15B|22B|34B|47M|85M|220M|770M|3.5M|0.5B|16K|32K|50K|90K|500K|750K|1.1T|2T|10T|42|512`,
+    ),
+  },
+};

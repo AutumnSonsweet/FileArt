@@ -1,0 +1,3 @@
+/** The site's mark: a pixel F with one red pixel. The favicon is the same drawing (public/favicon.svg). */
+export const MARK =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#f6f5f1"/><g fill="#1d1c1a"><rect x="7" y="6" width="5" height="5"/><rect x="12" y="6" width="5" height="5"/><rect x="17" y="6" width="5" height="5"/><rect x="7" y="11" width="5" height="5"/><rect x="7" y="16" width="5" height="5"/><rect x="12" y="16" width="5" height="5"/><rect x="7" y="21" width="5" height="5"/></g><rect x="22" y="6" width="5" height="5" fill="#d9482b"/><rect width="31" height="31" x=".5" y=".5" rx="6.5" fill="none" stroke="#1d1c1a" stroke-opacity=".15"/></svg>';

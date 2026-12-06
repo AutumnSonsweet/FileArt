@@ -1,0 +1,36 @@
+{
+  "name": "fileart",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A lossless file encoding carried by music, pictures and articles.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "node scripts/e2e.ts",
+    "samples": "node scripts/samples.ts",
+    "samples:build": "node scripts/build-samples.ts",
+    "perf": "node scripts/perf.ts",
+    "ratios": "node scripts/ratios.ts",
+    "readme": "node scripts/readme.ts"
+  },
+  "dependencies": {
+    "jdenticon": "3.3.0",
+    "preact": "^10.29.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

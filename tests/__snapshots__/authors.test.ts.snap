@@ -1,0 +1,529 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`claude-fable-5.2 image cloth > matches the recorded output for this version 1`] = `
+[
+  3600776780,
+  1800051069,
+  224507898,
+]
+`;
+
+exports[`claude-fable-5.2 music loom-song > matches the recorded output for this version 1`] = `
+[
+  1989199260,
+  1960614082,
+  2942983059,
+]
+`;
+
+exports[`claude-fable-5.2 text draft-en > matches the recorded output for this version 1`] = `
+[
+  3662085949,
+  1751916290,
+  2549299159,
+]
+`;
+
+exports[`claude-fable-5.2 text draft-zh > matches the recorded output for this version 1`] = `
+[
+  3228715542,
+  4168150122,
+  4208445608,
+]
+`;
+
+exports[`claude-opus-5.5 image diatoms > matches the recorded output for this version 1`] = `
+[
+  3974789935,
+  2612423675,
+  314720238,
+]
+`;
+
+exports[`claude-opus-5.5 music passacaglia > matches the recorded output for this version 1`] = `
+[
+  3239821824,
+  3199361949,
+  3150128676,
+]
+`;
+
+exports[`claude-opus-5.5 text notebook-en > matches the recorded output for this version 1`] = `
+[
+  1889737683,
+  1478487302,
+  607119537,
+]
+`;
+
+exports[`claude-opus-5.5 text notebook-zh > matches the recorded output for this version 1`] = `
+[
+  2006290193,
+  107225996,
+  730045627,
+]
+`;
+
+exports[`fileart image bauhaus > matches the recorded output for this version 1`] = `
+[
+  793306922,
+  4073976048,
+  4047588378,
+]
+`;
+
+exports[`fileart image circuit > matches the recorded output for this version 1`] = `
+[
+  396767685,
+  31692992,
+  2912472511,
+]
+`;
+
+exports[`fileart image contour > matches the recorded output for this version 1`] = `
+[
+  3287755696,
+  720160162,
+  3324299510,
+]
+`;
+
+exports[`fileart image enso > matches the recorded output for this version 1`] = `
+[
+  2935592606,
+  4017934323,
+  1612876932,
+]
+`;
+
+exports[`fileart image flow > matches the recorded output for this version 1`] = `
+[
+  4016940188,
+  3968446242,
+  2223149322,
+]
+`;
+
+exports[`fileart image glass > matches the recorded output for this version 1`] = `
+[
+  2709635861,
+  530726393,
+  278376283,
+]
+`;
+
+exports[`fileart image kaleido > matches the recorded output for this version 1`] = `
+[
+  3954841963,
+  1841688536,
+  1165518029,
+]
+`;
+
+exports[`fileart image loops > matches the recorded output for this version 1`] = `
+[
+  3585746199,
+  217396478,
+  3308094462,
+]
+`;
+
+exports[`fileart image memphis > matches the recorded output for this version 1`] = `
+[
+  2658821182,
+  4172799509,
+  3219481924,
+]
+`;
+
+exports[`fileart image papercut > matches the recorded output for this version 1`] = `
+[
+  4025371518,
+  3559713223,
+  3506419877,
+]
+`;
+
+exports[`fileart image ridges > matches the recorded output for this version 1`] = `
+[
+  1020142580,
+  4024975119,
+  1893172129,
+]
+`;
+
+exports[`fileart image rings > matches the recorded output for this version 1`] = `
+[
+  2588408772,
+  2010085879,
+  1648016730,
+]
+`;
+
+exports[`fileart image stars > matches the recorded output for this version 1`] = `
+[
+  2281251406,
+  1573248106,
+  3085801889,
+]
+`;
+
+exports[`fileart image woodcut > matches the recorded output for this version 1`] = `
+[
+  3286203196,
+  4046788083,
+  1105677187,
+]
+`;
+
+exports[`fileart music ambient > matches the recorded output for this version 1`] = `
+[
+  2393440355,
+  707784710,
+  272517772,
+]
+`;
+
+exports[`fileart music blues > matches the recorded output for this version 1`] = `
+[
+  2666755593,
+  2662298476,
+  1159223407,
+]
+`;
+
+exports[`fileart music bossa > matches the recorded output for this version 1`] = `
+[
+  3899351331,
+  1719783513,
+  4022119910,
+]
+`;
+
+exports[`fileart music chip > matches the recorded output for this version 1`] = `
+[
+  597701535,
+  1287000716,
+  3725103438,
+]
+`;
+
+exports[`fileart music guzheng > matches the recorded output for this version 1`] = `
+[
+  1358434019,
+  1637944721,
+  4091410567,
+]
+`;
+
+exports[`fileart music lofi > matches the recorded output for this version 1`] = `
+[
+  332835682,
+  1661064858,
+  3047394714,
+]
+`;
+
+exports[`fileart music minimal > matches the recorded output for this version 1`] = `
+[
+  1699990861,
+  2615238045,
+  440643396,
+]
+`;
+
+exports[`fileart music musicbox > matches the recorded output for this version 1`] = `
+[
+  2798798464,
+  3110114520,
+  1797260896,
+]
+`;
+
+exports[`fileart music piano > matches the recorded output for this version 1`] = `
+[
+  1046355167,
+  89270410,
+  780448988,
+]
+`;
+
+exports[`fileart music pop > matches the recorded output for this version 1`] = `
+[
+  735340733,
+  1978450868,
+  970763645,
+]
+`;
+
+exports[`fileart music synthwave > matches the recorded output for this version 1`] = `
+[
+  3574774056,
+  3840557461,
+  1036614247,
+]
+`;
+
+exports[`fileart text abstract > matches the recorded output for this version 1`] = `
+[
+  4208865143,
+  2204464177,
+  813723214,
+]
+`;
+
+exports[`fileart text aiessay > matches the recorded output for this version 1`] = `
+[
+  3849805766,
+  2104884445,
+  1505787837,
+]
+`;
+
+exports[`fileart text aiwriting > matches the recorded output for this version 1`] = `
+[
+  3269744995,
+  1329916129,
+  427592199,
+]
+`;
+
+exports[`fileart text apology > matches the recorded output for this version 1`] = `
+[
+  2323563452,
+  4010386168,
+  1859540947,
+]
+`;
+
+exports[`fileart text clickbait > matches the recorded output for this version 1`] = `
+[
+  801616048,
+  1779176286,
+  1174412640,
+]
+`;
+
+exports[`fileart text crazy > matches the recorded output for this version 1`] = `
+[
+  2322985189,
+  4038270798,
+  3998247119,
+]
+`;
+
+exports[`fileart text dating > matches the recorded output for this version 1`] = `
+[
+  2897782832,
+  2355357061,
+  4210397597,
+]
+`;
+
+exports[`fileart text essay > matches the recorded output for this version 1`] = `
+[
+  266138167,
+  1392517088,
+  4258681742,
+]
+`;
+
+exports[`fileart text fivestar > matches the recorded output for this version 1`] = `
+[
+  2057910557,
+  1892340424,
+  2703178875,
+]
+`;
+
+exports[`fileart text flattery > matches the recorded output for this version 1`] = `
+[
+  2133631525,
+  3961683932,
+  838304398,
+]
+`;
+
+exports[`fileart text horoscope > matches the recorded output for this version 1`] = `
+[
+  531912997,
+  3591944972,
+  3508279383,
+]
+`;
+
+exports[`fileart text jargon > matches the recorded output for this version 1`] = `
+[
+  3901946584,
+  2161967040,
+  1931090879,
+]
+`;
+
+exports[`fileart text linkedin > matches the recorded output for this version 1`] = `
+[
+  1598636157,
+  2198036388,
+  1252104944,
+]
+`;
+
+exports[`fileart text listing > matches the recorded output for this version 1`] = `
+[
+  1590686341,
+  1982661322,
+  3388223922,
+]
+`;
+
+exports[`fileart text mars > matches the recorded output for this version 1`] = `
+[
+  2629878704,
+  3508397446,
+  511846477,
+]
+`;
+
+exports[`fileart text memo > matches the recorded output for this version 1`] = `
+[
+  3960637034,
+  363322850,
+  3006693487,
+]
+`;
+
+exports[`fileart text moments > matches the recorded output for this version 1`] = `
+[
+  3751173776,
+  2849321129,
+  2261440035,
+]
+`;
+
+exports[`fileart text pitch > matches the recorded output for this version 1`] = `
+[
+  2328828833,
+  694255344,
+  589884292,
+]
+`;
+
+exports[`fileart text simp > matches the recorded output for this version 1`] = `
+[
+  1217175637,
+  102315994,
+  3371232334,
+]
+`;
+
+exports[`fileart text speech > matches the recorded output for this version 1`] = `
+[
+  132337173,
+  2592980668,
+  2522324294,
+]
+`;
+
+exports[`fileart text tautology > matches the recorded output for this version 1`] = `
+[
+  1650993944,
+  3602695096,
+  3711001947,
+]
+`;
+
+exports[`fileart text weekly > matches the recorded output for this version 1`] = `
+[
+  4203855252,
+  2050115202,
+  234847327,
+]
+`;
+
+exports[`fileart text wenyan > matches the recorded output for this version 1`] = `
+[
+  1947816385,
+  3721709479,
+  2744728609,
+]
+`;
+
+exports[`fileart text wine > matches the recorded output for this version 1`] = `
+[
+  1236960920,
+  3078190746,
+  2291472009,
+]
+`;
+
+exports[`fileart text xhs > matches the recorded output for this version 1`] = `
+[
+  1163158324,
+  3921245303,
+  772259979,
+]
+`;
+
+exports[`fileart text yearend > matches the recorded output for this version 1`] = `
+[
+  1705569470,
+  2372860221,
+  2298690305,
+]
+`;
+
+exports[`opensource image bin2png > matches the recorded output for this version 1`] = `
+[
+  1838083677,
+  225086234,
+  14726669,
+]
+`;
+
+exports[`opensource image binvis > matches the recorded output for this version 1`] = `
+[
+  855375872,
+  3412816512,
+  270891202,
+]
+`;
+
+exports[`opensource image fractal-hash > matches the recorded output for this version 1`] = `
+[
+  3876664490,
+  2603387819,
+  4133116135,
+]
+`;
+
+exports[`opensource image jdenticon > matches the recorded output for this version 1`] = `
+[
+  516868573,
+  1987889863,
+  266817385,
+]
+`;
+
+exports[`opensource image randomart > matches the recorded output for this version 1`] = `
+[
+  1128593921,
+  2800575305,
+  1423416704,
+]
+`;
+
+exports[`opensource music fractal-hash > matches the recorded output for this version 1`] = `
+[
+  239325906,
+  1006965379,
+  3586447561,
+]
+`;
+
+exports[`opensource music raw > matches the recorded output for this version 1`] = `
+[
+  4065131579,
+  2976888191,
+  4261890530,
+]
+`;
